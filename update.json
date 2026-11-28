@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
-  "url": "https://github.com/CRXZYBOY1/AI-Image-Upscaler/releases/download/v1.1.1/CZ-UPSCALER-Setup-1.1.1.exe",
-  "notes_th": "• แก้: กด 'อัปเดต' แล้วขึ้น Windows cannot find '\\' และโปรแกรมไม่เปิดกลับมา — ตอนนี้ติดตั้งเสร็จแล้วโปรแกรมเปิดใหม่เองถูกต้อง\n• เพิ่มเฝือง: ถ้ามีงานกำลังประมวลผล โปรแกรมจะไม่อัปเดตกลางงาน (จะแจ้งให้รอจบงานก่อน)\n• ความคมใหม่ทั้งระบบ: คมเฉพาะช่องความสว่าง หายรอยชายสี (ม่วง/เขียว) บนขอบ ภาพถ่ายคมขึ้น ~13% แสงเรืองรอบขอบเหลือครึ่งเดียว\n• โหมดภาพถ่ายคมขึ้นอีก ~41% (วัดแล้วขอบกว้างเท่าเดิม ไม่มีแสงเรืองเพิ่ม)\n• แก้: บันทึกไฟล์ TIFF ได้นามสกุล .tif แทน .tiff — โปรแกรม RIP มองเห็นไฟล์แน่นอน (ไฟล์ .tiff เก่ายังเปิดได้ปกติ)",
-  "notes_en": "- Fixed: clicking 'Update' showed \"Windows cannot find '\\'\" and the app never reopened — after install the app now relaunches correctly\n- New guard: updates are blocked while a job is processing (you'll be asked to wait until it finishes)\n- Sharpening re-engineered: luma-only sharpening removes colour fringes on edges; photos are ~13% sharper with half the halo\n- Photo preset pushes another ~41% sharper with the same edge width and no added glow\n- Fixed: TIFF saves now use the .tif extension so RIP software can see the files (old .tiff files still open fine)",
-  "sha256": "27e525f29a520add25eb2da078d77a1deb85fb404f45ee406ddd698a588efad1"
+  "version": "2.0.0",
+  "url": "https://github.com/CRXZYBOY1/AI-Image-Upscaler/releases/download/v2.0.0/CZ-UPSCALER-Setup-2.0.0.exe",
+  "notes_th": "• หน้าตาใหม่ทั้งโปรแกรม — ธีม Night Studio, เลย์เอาต์ใหม่, ไอคอนชุดใหม่ และโลโก้ใหม่\n• อัปเดตอัตโนมัติแบบบังคับ — เปิดโปรแกรมทุกครั้งจะเช็คและติดตั้งเวอร์ชันใหม่ให้เอง\n• บันทึกขนาดพิมพ์ตรงเป๊ะ — ไฟล์มีขนาด cm ตามที่กรอกจริง (PNG/TIFF/PDF) และ DPI ตรงตามต้นฉบับ\n• นำเข้าโปรไฟล์ ICC จาก RIP/แท่นพิมพ์ได้เอง + จำโฟลเดอร์บันทึกล่าสุด\n• ประวัติงานมีหน้าต่างพรีวิวใหญ่ + ปุ่มล้างรูปบนหน้าแรก",
+  "notes_en": "- Full visual redesign: Night Studio theme, new layout, new icon set and logo\n- Forced auto-update: every launch checks and installs the newest build\n- Print-size contract: saved files measure exactly the cm you entered (PNG/TIFF/PDF), DPI follows the source\n- Import ICC profiles from your RIP/printer; the save dialog remembers the last folder\n- History gets a large preview popup; the workspace has a clear-image button",
+  "sha256": "a74af81cac65745fb81cbaadd6f4a8ad39eb733ace711fd735b0308db52b9f4e"
 }
