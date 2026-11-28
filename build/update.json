@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "url": "https://github.com/CRXZYBOY1/AI-Image-Upscaler/releases/download/v2.0.0/CZ-UPSCALER-Setup-2.0.0.exe",
+  "notes_th": "• หน้าตาใหม่ทั้งโปรแกรม — ธีม Night Studio, เลย์เอาต์ใหม่, ไอคอนชุดใหม่ และโลโก้ใหม่\n• อัปเดตอัตโนมัติแบบบังคับ — เปิดโปรแกรมทุกครั้งจะเช็คและติดตั้งเวอร์ชันใหม่ให้เอง\n• บันทึกขนาดพิมพ์ตรงเป๊ะ — ไฟล์มีขนาด cm ตามที่กรอกจริง (PNG/TIFF/PDF) และ DPI ตรงตามต้นฉบับ\n• นำเข้าโปรไฟล์ ICC จาก RIP/แท่นพิมพ์ได้เอง + จำโฟลเดอร์บันทึกล่าสุด\n• ประวัติงานมีหน้าต่างพรีวิวใหญ่ + ปุ่มล้างรูปบนหน้าแรก",
+  "notes_en": "- Full visual redesign: Night Studio theme, new layout, new icon set and logo\n- Forced auto-update: every launch checks and installs the newest build\n- Print-size contract: saved files measure exactly the cm you entered (PNG/TIFF/PDF), DPI follows the source\n- Import ICC profiles from your RIP/printer; the save dialog remembers the last folder\n- History gets a large preview popup; the workspace has a clear-image button",
+  "sha256": "a74af81cac65745fb81cbaadd6f4a8ad39eb733ace711fd735b0308db52b9f4e"
+}

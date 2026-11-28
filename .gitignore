@@ -1,0 +1,45 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------- Virtual environments ----------
+.venv/
+venv/
+env/
+ENV/
+
+# ---------- Build / packaging output (multi-GB, never commit) ----------
+build/*
+!build/CZ-UPSCALER.iss
+!build/PhantomUpscale.spec
+!build/build.py
+!build/make_release.bat
+!build/update.json
+!build/release_notes_*.md
+!build/installer/
+dist/
+*.exe
+*.msi
+*.pkg
+
+# ---------- AI model weights ----------
+# Shipped inside the installer and downloaded by Model Manager at runtime.
+# Keeping them in git would add >1.2 GB per clone.
+assets/models/
+assets/models V2/
+build/models-optional/
+
+# ---------- Runtime / dev artifacts ----------
+*.log
+_*.tif
+truth*.json
+
+# ---------- Website sources (own repos: czupcaler-web / cztools-main) ----------
+WEB/
+Web-Main/

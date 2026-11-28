@@ -1,0 +1,85 @@
+QFontDatabase: Cannot find font directory C:/Users/CRXZY/Desktop/AI Image Upscaler/.venv/Lib/site-packages/PySide6/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+PASS  splash screen smoke  — construct + tips + fade-out ok
+PASS  font: LINE Seed Sans TH bundled  — LINE Seed Sans TH
+PASS  shell: title + version + icon  — CZ-UPSCALER  ·  v1.0.0
+PASS  inputs: no wheel hijack  — 30 inputs never hijack scrolling
+This plugin does not support raise()
+This plugin does not support grabbing the keyboard
+PASS  combo: glow while selecting  — glow on open / off on close
+PASS  hardware chips refresh  — GPU / CPU: CUDA | หน่วยความจำ: 10224 MB
+PASS  sidebar: brand row  — brand ok
+PASS  nav: 7 pages reachable  — 8 pages reachable
+PASS  language toggle th<->en + flags  — '🇹🇭  ไทย' / '🇬🇧  English'
+PASS  add image via dialog  — audit_img.png 96 x 96 px
+PASS  history page: cards + thumbnails  — 1 cards
+PASS  history: open from card  — audit_img.png
+PASS  history: delete one entry  — 1 -> 0 entries
+PASS  history: clear all + empty state  — cleared + empty state
+PASS  nav_more disclosure + persist  — expand/collapse + persist ok
+PASS  credit + version  — v1.0.0  ·  พัฒนาโดย METHA CHANONTREE
+PASS  work combo: 7 modes  — ['auto', 'sign', 'photo', 'product', 'portrait', 'anime', 'graphics']
+PASS  work combo applies preset  — graphics->auto, photo->balanced
+PASS  work auto resolves by content  — auto -> product
+PASS  scale segment values  — auto/1/2/4/8 all settable
+PASS  advanced disclosure  — ▾/▸ + visibility ok
+PASS  AI toggle -> engine enable  — linked
+PASS  engine combo -> device  — device persisted
+PASS  noise segment -> denoise  — noise -> settings.denoise
+PASS  tile + tta segments  — tile + tta ok
+PASS  size fields mirror print page  — panel <-> print page mirror
+PASS  start without image -> info  — info box, no crash
+PASS  i18n: every key exists th+en  — 278 keys, all present in th+en
+PASS  thai_error mapping  — หน่วยความจำไม่พอ — ลองเปิด โหมดประหยัดแรม ในปรับแต่งขั้นสูง หรือลดขนาดขยาย
+PASS  e2e: AI upscale 4x + autosave + explorer  — 384x384, saved=audit_img_upscaled_20261101_051639.png
+PASS  tile progress shows %  — ไทล์ 3/9 — 33%
+PASS  ETA appears on tile progress  — ไทล์ 4/100 — 4%  ·  เหลือ ~24 วิ
+PASS  e2e: alpha toggle -> RGBA  — 192x192, saved=audit_img_upscaled_20261101_051639.png
+PASS  e2e: AI off -> Lanczos path  — 192x192, saved=audit_img_upscaled_20261101_051639.png
+Traceback (most recent call last):
+  File "C:\Users\CRXZY\Desktop\AI Image Upscaler\app\ui\widgets.py", line 626, in _fade_out
+    if not toast.isVisible():
+           ^^^^^^^^^^^^^^^^^
+RuntimeError: Internal C++ object (PySide6.QtWidgets.QLabel) already deleted.
+Traceback (most recent call last):
+  File "C:\Users\CRXZY\Desktop\AI Image Upscaler\app\ui\widgets.py", line 626, in _fade_out
+    if not toast.isVisible():
+           ^^^^^^^^^^^^^^^^^
+RuntimeError: Internal C++ object (PySide6.QtWidgets.QLabel) already deleted.
+PASS  cancel running job  — msg='ยกเลิกแล้ว'
+PASS  failure handler (OOM -> Thai)  — หน่วยความจำไม่พอ — ลองเปิด โหมดประหยัดแรม ในปรับแต่งขั้นสูง หรือลดขนาดขยาย
+PASS  effects: toast/overlay/pulse/fade  — toast + overlay + pulse + fade
+PASS  zoom buttons  — in/out/100/fit
+PASS  wheel zoom with anchor  — anchor zoom in/out
+PASS  original/split view toggles  — original/split exclusive
+PASS  shortcuts Ctrl+O / Ctrl+0  — Ctrl+O, Ctrl+0
+PASS  enhance: auto enhance  — auto_enhance applied
+PASS  enhance: reset restores upscaled  — back to original (no upscale yet)
+PASS  print: px readout  — 1181 × 591 px @ 300 DPI
+PASS  print: insufficient-pixel warning  — (cleared at safe size)
+PASS  print: apply frame  — frame on canvas + print canvas
+PASS  color: profiles listed  — 3 profiles: sRGB IEC61966-2.1, Adobe RGB (1998), Agfa : Swop Standard
+PASS  color: sRGB -> CMYK convert + proof  — proof set, gamut: เตือนสีนอกขอบเขต: 75.2% ของพิกเซลอยู่นอกขอบเขตสีที่งานพิมพ์ร
+PASS  export: format field states  — png/tiff/pdf field states
+PASS  export: PNG  — 472 KB, checks={'size_bytes': 483720, 'pixels': '400x400', 'mode': 'RGB', 'dpi': (299.9994, 299.9994), 'icc_embedded': True, 'icc_bytes': 3144}
+PASS  export: open-folder button reveals file  — C:\Users\CRXZY\AppData\Local\Temp\czaudit_lxmkvnwn\export_test.png
+PASS  export: TIFF 16-bit  — 644 KB, checks={'size_bytes': 659654, 'pixels': '400x400', 'mode': 'RGB', 'dpi': (300.0, 300.0), 'icc_embedded': True, 'icc_bytes': 3144}
+PASS  export: PDF with bleed+marks  — 472 KB, checks={'size_bytes': 483810, 'page_pt': '300.47x158.74', 'page_cm': '10.60x5.60', 'page_in': '4.173x2.205', 'effective_dpi': '96', 'image/Im0': {'width': 400, 'height': 400, 'bpc': 8, 'colorspace': '<pikepdf.Array([ "/ICCBased", {\n  "/Alternate": "/DeviceRGB",\n  "/N": 3,\n  "/Stream": pikepdf.Stream(owner=<...>, data=<...>, {\n    "/Filter": "/FlateDecode",\n    "/Length": 2596\n  })\n} ])>', 'icc': True}}
+PASS  export: CMYK without proof -> guard  — blocked with Thai message (no crash)
+This plugin does not support raise()
+This plugin does not support grabbing the keyboard
+PASS  quick download (1-click PNG)  — 472 KB
+PASS  models: cards rendered  — 8 cards rendered
+PASS  models: per-card buttons  — dl=2 rm=6 verify=6
+PASS  models: verify installed  — ตรวจสอบผ่าน: 8dc7edb9ac80ccdc30c3a5dca6616509367f05fbc184ad95b731f05be
+PASS  models: remove missing -> False  — returns False, no crash
+PASS  models: download-cancel wiring  — wiring + idle no-op ok
+PASS  settings: roundtrip save/load  — saved + reloaded + restored
+PASS  settings: font size scale  — slider + live preview + persist
+PASS  settings: browse output folder  — C:\Users\CRXZY\AppData\Local\Temp\czaudit_lxmkvnwn\picked_dir
+PASS  settings: load fills UI  — UI reflects saved settings
+PASS  closeEvent saves settings  — closeEvent saved settings
+PASS  entry point: main.py smoke run  — alive after 6s — past the startup-crash window
+
+============================================================
+TOTAL: 66  PASS: 66  FAIL: 0
